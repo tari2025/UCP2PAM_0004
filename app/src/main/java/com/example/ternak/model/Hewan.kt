@@ -1,6 +1,5 @@
+
 package com.example.ternak.model
-
-
 
 import kotlinx.serialization.Serializable
 

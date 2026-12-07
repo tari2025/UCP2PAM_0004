@@ -1,0 +1,15 @@
+[33mc9d8449[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m Menambahkan color resources
+[33m6465571[m Konfigurasi tema aplikasi
+[33m8cb7fef[m Menambahkan dimension resources
+[33m9197244[m Menambahkan string resources
+[33mdef7438[m Membuat HewanRepository
+[33m44bcb82[m Membuat AuthRepository
+[33m4a2f255[m Membuat TokenDataStore untuk JWT
+[33ma6fdace[m Konfigurasi RetrofitClient
+[33m033e530[m Membuat ApiService
+[33mba19f0e[m Membuat model Hewan
+[33mcb8b79c[m membuat AuthResponse.kt
+[33mef209b1[m Membuat AuthRequest
+[33m6cb3558[m Membuat struktur folder
+[33m892c80d[m Menambahkan model, network dan datastore
+[33m6c6231f[m Initial commit project Ternak

@@ -1,3 +1,4 @@
+
 package com.example.ternak.repository
 
 import com.example.ternak.datastore.TokenDataStore
@@ -47,5 +48,32 @@ class HewanRepository(
         if (!response.isSuccessful) {
             error("Gagal menghapus hewan")
         }
+    }
+
+    suspend fun beliHewan(id: Int): Hewan {
+
+        val hewan = getDetail(id)
+
+        if (hewan.status != "tersedia") {
+            error("Hewan sudah terjual")
+        }
+
+        val request = HewanRequest(
+            nama = hewan.nama,
+            jenis = hewan.jenis,
+            tanggal_lahir = hewan.tanggal_lahir,
+            harga = hewan.harga,
+            status = "terjual"
+        )
+
+        editHewan(id, request)
+
+        val hasil = getDetail(id)
+
+        if (hasil.status != "terjual") {
+            error("Status pembelian gagal diperbarui")
+        }
+
+        return hasil
     }
 }
