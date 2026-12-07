@@ -1,3 +1,57 @@
 <resources>
-    <string name="app_name">ternak</string>
+
+    <string name="app_name">TernakKU</string>
+
+    <!-- Login -->
+    <string name="login">Login</string>
+    <string name="login_title">Masuk ke akun Anda</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="belum_punya_akun">Belum punya akun? Daftar</string>
+
+    <!-- Register -->
+    <string name="register">Daftar</string>
+    <string name="register_title">Daftar Akun</string>
+    <string name="username">Username</string>
+    <string name="sudah_punya_akun">Sudah punya akun? Login</string>
+
+    <!-- Home -->
+    <string name="daftar_hewan">Daftar Hewan</string>
+    <string name="cari_hewan">Cari Hewan</string>
+    <string name="total_hewan">Total hewan: %1$d</string>
+    <string name="data_kosong">Data hewan tidak ditemukan</string>
+    <string name="refresh">Refresh</string>
+
+    <!-- Data Hewan -->
+    <string name="nama_hewan">Nama Hewan</string>
+    <string name="jenis_hewan">Jenis Hewan</string>
+    <string name="tanggal_lahir">Tanggal Lahir</string>
+    <string name="format_tanggal">YYYY-MM-DD</string>
+    <string name="harga">Harga</string>
+    <string name="status">Status</string>
+    <string name="tersedia">Tersedia</string>
+    <string name="terjual">Terjual</string>
+
+    <!-- CRUD -->
+    <string name="tambah_hewan">Tambah Hewan</string>
+    <string name="detail_hewan">Detail Hewan</string>
+    <string name="edit_hewan">Edit Hewan</string>
+    <string name="hapus_hewan">Hapus Hewan</string>
+    <string name="simpan">Simpan</string>
+    <string name="hapus">Hapus</string>
+    <string name="batal">Batal</string>
+    <string name="kembali">Kembali</string>
+    <string name="konfirmasi_hapus">Yakin ingin menghapus data ini?</string>
+
+    <!-- Logout -->
+    <string name="logout">Logout</string>
+    <string name="konfirmasi_logout">Apakah Anda ingin keluar?</string>
+    <string name="ya">Ya</string>
+
+    <!-- Pesan -->
+    <string name="loading">Memproses...</string>
+    <string name="coba_lagi">Coba Lagi</string>
+    <string name="error">Terjadi kesalahan</string>
+    <string name="wajib_diisi">Kolom wajib diisi</string>
+
 </resources>
